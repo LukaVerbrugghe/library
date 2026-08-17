@@ -1,3 +1,7 @@
 body{
-    color: hotpink;
+    font-family: "Segoe UI", SansSerif, serif;
+}
+
+td, th{
+    border: black 1px solid;
 }
